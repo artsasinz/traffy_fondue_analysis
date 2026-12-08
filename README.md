@@ -22,4 +22,5 @@ ___
 
 Credit to
 * **Thaland Bangkok District Boundaries (GeoJSON):** Sourced from [`pcrete/gsvloader-demo`](https://github.com/pcrete/gsvloader-demo) (Used under the MIT License).
-* **Bangkok's Traffy Fondue Records:** via `https://bangkok.traffy.in.th/`.
+* **Bangkok's Traffy Fondue Records:** via [`Traffy x Bangkok - Traffy Fondue
+`](https://bangkok.traffy.in.th/).
